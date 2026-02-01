@@ -1,0 +1,26 @@
+{
+  "cli": {
+    "version": ">= 0.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "ios": { "resourceClass": "m-medium" },
+      "android": { "resourceClass": "medium" }
+    },
+    "production": {
+      "ios": { "resourceClass": "m-medium" },
+      "android": { "resourceClass": "medium" }
+    }
+  },
+  "submit": {
+    "preview": {},
+    "production": {
+      "ios": {
+        "ascAppId": "6758147215"
+      }
+    }
+  }
+}
+

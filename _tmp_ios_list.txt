@@ -1,0 +1,7 @@
+﻿Failed to get Git root path with `git rev-parse --show-toplevel`. Error: spawn git ENOENT
+Falling back to using current working directory as project root.
+You can set `EAS_PROJECT_ROOT` environment variable to let eas-cli know where your project is located.
+
+Builds for @kawashun/secret-photo-vault:
+
+

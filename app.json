@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Kawa Vault: Secret Album",
+    "slug": "secret-photo-vault",
+    "version": "1.0.2",
+    "platforms": ["ios", "android"],
+    "scheme": "secret-photo-vault",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      "expo-file-system",
+      "expo-media-library",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-9492630687794560~3699622450",
+          "iosAppId": "ca-app-pub-9492630687794560~8951949137"
+        }
+      ]
+    ],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.secretphotovault.app",
+      "buildNumber": "21",
+      "supportsTablet": true,
+      "requireFullScreen": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSPhotoLibraryUsageDescription": "Allow access to your photo library so you can select photos and videos to store inside the app's private vault (e.g., pick a photo from your library and add it to the vault).",
+        "NSPhotoLibraryAddUsageDescription": "This app does not upload your media. If you choose to export or save from the app in the future, this permission allows saving a selected photo or video to your library (e.g., save an item from the vault back to Photos)."
+      }
+    },
+    "android": {
+      "package": "com.secretphotovault.app",
+      "versionCode": 21,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#dad8ef"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "admob": {
+        "bannerUnitIdIos": "ca-app-pub-9492630687794560/3571629942",
+        "bannerUnitIdAndroid": "ca-app-pub-9492630687794560/3476261177"
+      },
+      "eas": {
+        "projectId": "8880158e-e40b-4a91-8e4b-b0596e040f27"
+      }
+    }
+  }
+}

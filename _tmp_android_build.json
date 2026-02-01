@@ -1,0 +1,44 @@
+﻿Failed to get Git root path with `git rev-parse --show-toplevel`. Error: spawn git ENOENT
+Falling back to using current working directory as project root.
+You can set `EAS_PROJECT_ROOT` environment variable to let eas-cli know where your project is located.
+[
+  {
+    "id": "56b37b87-6159-43d1-834f-25b85e5f5feb",
+    "status": "IN_PROGRESS",
+    "platform": "ANDROID",
+    "artifacts": {},
+    "fingerprint": {
+      "id": "019be55e-305a-7a1f-a91f-76bfb86edcf0",
+      "hash": "3196de2635382ae0e430aa5feca2d3b38eeb5520"
+    },
+    "initiatingActor": {
+      "id": "97c734b0-a883-4714-b0d6-92fe8a204d5a",
+      "displayName": "kawashun"
+    },
+    "logFiles": [
+      "https://job-logs.eascdn.net/production/56b37b87-6159-43d1-834f-25b85e5f5feb/1769079714215-c4ac63f8-ef26-459e-b36b-0e42de8a90e2.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260122%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260122T110459Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=2ca8f71bc44eb27d5d4d0048168de7a1f985a521ee017bacb2c86cda369cc111f2c765891bb5a945bbac2db4f7f2cc54db1b9d76f530c85b4ef9f6053cc5075026232e97b2291d6b7c1725e90adcb062b9aa5380194fdf6fa4853d84782577d3a2194cc4f3297c16cad8248793c9bd3b9d5ae3bf465ef82518c41ae3c1b103ba8c96bece22b468ce4270471b273bfe617013afde04cb36a3125dea2aca60de3a10a086986fc8f4cfd25a92717dd5238a8aa44b382d2fbcb6e97b66407ed77e3923b81ae9dd923a39c3ab617a73f607e49a5e55ea7de8119c87d748375d773d50cc20beb6f74544c97f4db7893ad170c25fbfb17a2348793c8013be9cb5e46799",
+      "https://job-logs.eascdn.net/production/56b37b87-6159-43d1-834f-25b85e5f5feb/1769079720699-58704e10-b23f-4556-a2c0-8ef4198c974c.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260122%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260122T110459Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=49406d2c0a0a231ff39bfe3c9adeef28ffcd4f7c691a1f3fc7c2182253961a47dea9f28d54adf11f1e80be35d49d290d03e1e1260c523ed2779a724014c51aa476bf2b99adeec0e27191b9ff59720839db8a0efb61ed9f66a4e56afea18122717bafc05f7efb82ab4043b5e29f7cc5be2104dd33dd97aaaa14e31eddaa006399734c261766f2b1a796f3894d6b1ee13003120949b20b283d49923d6d57b050a77bc6d174b121d36b2819def79fc21785587b04f3e8730feff47205ee465da4b3fcf89a1fe3234e75a5d1f1965e01cebea5dc530ee4202610ae65ea06a91081dd9c6e582141c3722242d11a959b53abf48471781180922e12a7ecb0eb75c877a9",
+      "https://job-logs.eascdn.net/production/56b37b87-6159-43d1-834f-25b85e5f5feb/1769079720931-1042df35-80cb-41a3-ae75-3a809446a033.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260122%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260122T110459Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=4fbc377deffb0f353e227fded5e81098373834649bbcb5633d0ed34bb0ea32939b54a3061376a0acde621cab666b8ba89d801fee39b5acc52f201af73a5af8f3b122fe532a71ccc8614352c82f704cbce8b97531001cc267bf7414d4e452384496a1c1281f98735edf4dcbd4f9260d669ecae0c1a3c5b470a9b86e5ef565c6d5556ffe8fda25f4c0a69d7f18f1246c538d415e728bc4a2950bed20250e6e3adc8a54e5af97731e25b994764ce37de9b3505895e5224e4c326fc9dd7491fdb94a18eba492f60273119f897d13e812585a67517bf597db2cafa52d863b78c9924fdc9e585f9954ddb37847f87025a64678c07424b40d27b7f0447e5efd8146ba31",
+      "https://job-logs.eascdn.net/production/56b37b87-6159-43d1-834f-25b85e5f5feb/1769079721120-55bafccf-0622-4adf-ac60-3a365baa6fda.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260122%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260122T110459Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=2f271ce528cfd35b0994b16c6289070b2c9ff52d6e0d1130b3e901baf1a4e9eb379d677fd387e25c903dcdda55f35cfac1dec5e4053c4a0eae204e4434e546fc452a5ef5cf376bc9379b436e896197f9913f6ff8804c352e7ff2449a965be19ca353a1dffdc8f4f1613936f3b21501f1346459451ab6c650d6243ce7e2c404d6314423649836bc7bf06495a5e3e1607a970454af2ade0bd3c8dc0901fac0ec0b8d5683cc56eaa19d4e438beadd7c48e07d73bf20d3604603ff8f76ac7044450470b51ff92103bd43cf2c9b3b133622b1fadec60d455074bd053a2a59f256e644173fdc70014aab1a0dc09b84007da769e65c9e7b948581c787585b286ec0dbf4"
+    ],
+    "project": {
+      "id": "8880158e-e40b-4a91-8e4b-b0596e040f27",
+      "name": "secret-photo-vault",
+      "slug": "secret-photo-vault",
+      "ownerAccount": {
+        "id": "c70819e4-ab3a-4689-b8f1-bc7a52b7d75e",
+        "name": "kawashun"
+      }
+    },
+    "distribution": "STORE",
+    "buildProfile": "production",
+    "sdkVersion": "54.0.0",
+    "appVersion": "1.0.0",
+    "appBuildVersion": "1",
+    "priority": "NORMAL_PLUS",
+    "createdAt": "2026-01-22T11:01:53.596Z",
+    "updatedAt": "2026-01-22T11:02:42.843Z",
+    "expirationDate": "2026-02-21T11:01:53.844Z",
+    "isForIosSimulator": false
+  }
+]
